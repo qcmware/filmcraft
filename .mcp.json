@@ -2,11 +2,20 @@
   "mcpServers": {
     "filmcraft": {
       "command": "target/release/filmcraft-cli",
-      "args": ["mcp", "--bridge", "127.0.0.1:9876"]
+      "args": ["mcp", "--bridge", "127.0.0.1:9880"]
     },
     "filmcraft-headless": {
       "command": "target/release/filmcraft-cli",
       "args": ["mcp", "--demo"]
+    },
+    "filmcraft-qcmware": {
+      "type": "stdio",
+      "command": "D:\\Projects\\filmcraft\\target\\release\\filmcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--bridge",
+        "127.0.0.1:9880"
+      ]
     }
   }
 }
